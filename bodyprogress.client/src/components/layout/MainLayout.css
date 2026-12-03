@@ -1,0 +1,27 @@
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+.app-content {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.app-header {
+    height: 70px;
+    flex-shrink: 0;
+}
+
+.app-header {
+    flex-shrink: 0;
+}
+
+.bottom-navigation {
+    flex-shrink: 0;
+}
+

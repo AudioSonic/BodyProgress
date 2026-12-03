@@ -1,6 +1,6 @@
 import { fileURLToPath, URL } from 'node:url';
 
-import { defineConfig } from 'vite';
+import { defineConfig } from 'vitest/config'; /* von vite auf vitest/config geändert*/
 import plugin from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
@@ -57,5 +57,11 @@ export default defineConfig({
             key: fs.readFileSync(keyFilePath),
             cert: fs.readFileSync(certFilePath),
         }
+    },
+    /* Test Abschnitt hinzugefügt*/
+    test: {
+        globals: false, /* Testfunktionen müssen explizit aus Vitest importiert werden. */
+        environment: 'node', /* Standardumgebung für Tests ohne Browser-DOM. Es gibt auch jsdom für Browserumgebungssimulation*/
+        include: ['src/**/*.{test,spec}.{ts,tsx}'], /* Legt fest, welche Dateien vitest als tests erkennt*/
     }
 })

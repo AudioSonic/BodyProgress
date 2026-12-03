@@ -3,9 +3,37 @@
     margin: 0 auto;
     padding: 2rem;
     text-align: center;
+    color: white;
 }
 
 th, td {
     padding-left: 1rem;
     padding-right: 1rem;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 90vh;
+}
+
+.app-header{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.app button{
+    color: var(--primary-text);
+}
+
+img{
+    height: 50px;
+    width: auto;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    gap: 9px;
 }
