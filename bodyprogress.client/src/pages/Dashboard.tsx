@@ -4,7 +4,7 @@ import { getMeasurements } from "../services/MeasurementService";
 import type { Measurement } from "../types/Measurement";
 import { getUserProfile } from "../services/UserProfileService";
 import type { UserProfile } from "../types/UserProfile";
-import { calculateProgress } from "../utils/calculateBodyFatProgress";
+import { calculateBodyFatProgress } from "../utils/calculations";
 import { formatDate } from "../utils/formatDate";
 
 function Dashboard(){
@@ -30,7 +30,7 @@ function Dashboard(){
     const targetKFA = userProfile.bodyFatGoal;
     const beginDate = formatDate(userProfile.beginnDate);
 
-    const progress = calculateProgress(startKFA, currentKFA, targetKFA);
+    const progress = calculateBodyFatProgress(startKFA, currentKFA, targetKFA);
 
     return(
         <>

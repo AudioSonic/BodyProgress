@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { calculateBMI } from './calculations';
+import { calculateBMI, calculateBodyFatProgress } from './calculations';
 
 describe('calculateBMI', () => {
 
@@ -32,3 +32,18 @@ describe('calculateBMI', () => {
         expect(() => calculateBMI(weight, height)).toThrow();
     });
 });
+
+describe('calculateBodyFat', () => {
+    it('sollte den korrekten KFA berechnen', () => {
+        // Arrange
+        const startKFA = 36;
+        const currentKFA = 28;
+        const targetKFA = 20;
+
+        // Act
+        const result = calculateBodyFatProgress(startKFA, currentKFA, targetKFA);
+
+        // Assert
+        expect(result).toBeCloseTo(50);
+    })
+})
