@@ -5,11 +5,11 @@ export interface UserProfile{
     dateOfBirth: string,
     profilePicture: string | null,
     height: number,
-    currentBodyFat: number,
-    age: number,
+    currentBodyFat: number | 0,
+    age: number | 0,
     gender: string,
     beginnDate: string,
     endDate: string,
-    weightGoal: number,
-    bodyFatGoal: number
+    weightGoal: number, 
+    bodyFatGoal: number | 0
 }

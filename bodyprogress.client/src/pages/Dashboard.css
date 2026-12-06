@@ -1,0 +1,9 @@
+.bodyfat-overview{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bodyfat-progressbar{
+    width: 80vw;
+}

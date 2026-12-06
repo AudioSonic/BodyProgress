@@ -1,3 +1,4 @@
+
 # ==========================================
 # OPERATING SYSTEM
 # ==========================================
@@ -34,10 +35,10 @@ Desktop.ini
 # NODE.JS / REACT / VITE
 # ==========================================
 
-node_modules/
-dist/
-dist-ssr/
-.vite/
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
 
 # Logs
 logs/
@@ -63,16 +64,23 @@ lerna-debug.log*
 # ==========================================
 
 # Build output
-[Bb]in/
-[Oo]bj/
+**/[Bb]in/
+**/[Oo]bj/
+**/publish/
+**/artifacts/
 
-# Visual Studio publish output
-publish/
-artifacts/
+# Compiled files
+*.dll
+*.exe
+*.pdb
 
 # NuGet
 *.nupkg
 *.snupkg
+
+# Cache
+*.cache
+*.cache.json
 
 # Test results
 TestResults/
@@ -83,6 +91,18 @@ TestResults/
 # ASP.NET Core local settings
 appsettings.*.local.json
 secrets.json
+
+
+# ==========================================
+# DATABASES
+# ==========================================
+
+# SQLite local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
 
 
 # ==========================================
