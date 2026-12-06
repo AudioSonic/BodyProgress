@@ -12,7 +12,7 @@ namespace BodyProgress.Server.Controllers
     {
         private static List<UserProfile> _profiles = new List<UserProfile>
         {
-            new UserProfile {Id=1, Name="Alex", MailAdress="stach.alex@yahoo.de", DateOfBirth=DateOnly.Parse("1994-12-27"), ProfilePicture="", Height=174.0M, CurrentBodyFat=36.0M, Age=32, Gender=Gender.male, BeginnDate=DateTime.Now, EndDate=DateTime.Parse("2027-12-31"), WeightGoal=82.0M, BodyFatGoal=20.0M }
+            new UserProfile {Id=1, Name="Alex", MailAdress="stach.alex@yahoo.de", DateOfBirth=DateOnly.Parse("1994-12-27"), ProfilePicture="", Height=174.0M, StartBodyFat=36.0M, StartBodyWeight=110.0M, Age=32, Gender=Gender.male, BeginnDate=DateTime.Now, EndDate=DateTime.Parse("2027-12-31"), WeightGoal=82.0M, BodyFatGoal=20.0M }
         };
 
         // GET: api/<UserProfilesController>
@@ -64,7 +64,8 @@ namespace BodyProgress.Server.Controllers
             existingUserProfile.DateOfBirth = updatedProfile.DateOfBirth;
             existingUserProfile.ProfilePicture = updatedProfile.ProfilePicture;
             existingUserProfile.Height = updatedProfile.Height;
-            existingUserProfile.CurrentBodyFat = updatedProfile.CurrentBodyFat;
+            existingUserProfile.StartBodyFat = updatedProfile.StartBodyFat;
+            existingUserProfile.StartBodyWeight = updatedProfile.StartBodyWeight;
             existingUserProfile.Age = updatedProfile.Age;
             existingUserProfile.Gender = updatedProfile.Gender;
             existingUserProfile.BeginnDate = updatedProfile.BeginnDate;

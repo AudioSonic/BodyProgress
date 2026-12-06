@@ -10,7 +10,8 @@ namespace BodyProgress.Server.Data
         public DateOnly DateOfBirth { get; set; }
         public string? ProfilePicture {  get; set; }
         public decimal Height { get; set; }
-        public decimal CurrentBodyFat { get; set; }
+        public decimal StartBodyFat { get; set; }
+        public decimal StartBodyWeight { get; set; }
         public int Age { get; set; }
         public Gender Gender { get; set; }
         public DateTime BeginnDate { get; set; }

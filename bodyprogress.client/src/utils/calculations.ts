@@ -11,7 +11,7 @@ export function calculateBMI(weight: number, height: number): number {
     return weight / (height * height);
 }
 
-export function calculateBodyFatProgress(
+export function calculateGoalProgress(
     start: number,
     current: number,
     target: number
