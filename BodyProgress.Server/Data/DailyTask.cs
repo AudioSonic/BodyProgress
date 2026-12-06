@@ -4,8 +4,8 @@
     {
         public int Id { get; set; }
         public DateTime Date { get; set; } = DateTime.Now;
-        public bool NutritionCompleted { get; set; } = false;
-        public bool CardioCompleted { get; set; } = false;
-        public bool StrengthTrainingCompleted { get; set; } = false;
+        public bool Nutrition { get; set; } = false;
+        public bool Cardio { get; set; } = false;
+        public bool StrengthTraining { get; set; } = false;
     }
 }

@@ -11,9 +11,9 @@ namespace BodyProgress.Server.Controllers
     {
         private static List<DailyTask> _tasks = new List<DailyTask> 
         {
-            new DailyTask {Id=1, Date=DateTime.Now, NutritionCompleted=true, CardioCompleted=true, StrengthTrainingCompleted=true},
-            new DailyTask {Id=2, Date=DateTime.Now, NutritionCompleted=true, CardioCompleted=false, StrengthTrainingCompleted=true},
-            new DailyTask {Id=3, Date=DateTime.Now, NutritionCompleted=false, CardioCompleted=true, StrengthTrainingCompleted=false}
+            new DailyTask {Id=1, Date=DateTime.Now, Nutrition=true, Cardio=true, StrengthTraining=true},
+            new DailyTask {Id=2, Date=DateTime.Now, Nutrition=true, Cardio=false, StrengthTraining=true},
+            new DailyTask {Id=3, Date=DateTime.Now, Nutrition=false, Cardio=true, StrengthTraining=false}
         };
 
         // GET: api/<DailyTasksController>
@@ -61,9 +61,9 @@ namespace BodyProgress.Server.Controllers
                 return NotFound();
             }
 
-            existingDailyTask.CardioCompleted = updatedTask.CardioCompleted;
-            existingDailyTask.NutritionCompleted = updatedTask.NutritionCompleted;
-            existingDailyTask.StrengthTrainingCompleted = updatedTask.StrengthTrainingCompleted;
+            existingDailyTask.Cardio = updatedTask.Cardio;
+            existingDailyTask.Nutrition = updatedTask.Nutrition;
+            existingDailyTask.StrengthTraining = updatedTask.StrengthTraining;
 
             return NoContent();
         }
