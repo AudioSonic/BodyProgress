@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { calculateBMI, calculateBodyFatProgress } from './calculations';
+import { calculateBMI, calculateGoalProgress } from './calculations';
 
 describe('calculateBMI', () => {
 
@@ -41,7 +41,7 @@ describe('calculateBodyFat', () => {
         const targetKFA = 20;
 
         // Act
-        const result = calculateBodyFatProgress(startKFA, currentKFA, targetKFA);
+        const result = calculateGoalProgress(startKFA, currentKFA, targetKFA);
 
         // Assert
         expect(result).toBeCloseTo(50);

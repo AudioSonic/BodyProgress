@@ -4,7 +4,7 @@ import { getMeasurements } from "../services/MeasurementService";
 import type { Measurement } from "../types/Measurement";
 import { getUserProfile } from "../services/UserProfileService";
 import type { UserProfile } from "../types/UserProfile";
-import { calculateBodyFatProgress } from "../utils/calculations";
+import { calculateGoalProgress } from "../utils/calculations";
 import { formatDate } from "../utils/formatDate";
 
 function Dashboard(){
@@ -25,22 +25,42 @@ function Dashboard(){
     return <p>Lade Daten...</p>;
     }
 
-    const startKFA = userProfile.currentBodyFat;
     const currentKFA = measurements[measurements.length-1].bodyFat;
+    const currentWeight = measurements[measurements.length-1].weight;
+
+    const startKFA = userProfile.startBodyFat;
     const targetKFA = userProfile.bodyFatGoal;
+    const startingWeight = userProfile.startBodyWeight;
+    const weightGoal = userProfile.weightGoal;
     const beginDate = formatDate(userProfile.beginnDate);
 
-    const progress = calculateBodyFatProgress(startKFA, currentKFA, targetKFA);
+    const bodyFatProgress = calculateGoalProgress(startKFA, currentKFA, targetKFA);
+    const bodyWeightProgress = calculateGoalProgress(startingWeight, currentWeight, weightGoal);
 
     return(
         <>
             <h1>Dashboard</h1>
             <span>Dein Fortschritt auf einem Blick</span>
             <div className="bodyfat-overview">
-                <progress className="bodyfat-progressbar" value={progress} max={100}></progress>
+                <progress className="bodyfat-progressbar" value={bodyFatProgress} max={100}></progress>
                 <span>{currentKFA}%</span>
                 <span>Ziel: unter {targetKFA}%</span>
                 <span>seit {beginDate}</span>
+            </div>
+
+            <div className="bodyweight-overview">
+                <span>Gewicht</span>
+                <div className="bodyweight-details">
+                    <span>{currentWeight} kg</span>
+                    <span>{currentWeight - startingWeight} kg</span>
+                </div>
+                <div className="progress-bar">
+                    <progress className="bodyweight-progressbar" value={bodyWeightProgress} max={100}></progress>
+                </div>
+                <div className="bodyweight-details">
+                    <span>Start: {startingWeight} kg</span>
+                    <span>Ziel: {weightGoal} kg</span>
+                </div>
             </div>
         </>
     )
