@@ -5,6 +5,7 @@ import type { Measurement } from "../types/Measurement";
 import { getUserProfile } from "../services/UserProfileService";
 import type { UserProfile } from "../types/UserProfile";
 import { calculateGoalProgress } from "../utils/calculations";
+import { calculateBMI } from "../utils/calculations";
 import { formatDate } from "../utils/formatDate";
 
 function Dashboard(){
@@ -32,10 +33,12 @@ function Dashboard(){
     const targetKFA = userProfile.bodyFatGoal;
     const startingWeight = userProfile.startBodyWeight;
     const weightGoal = userProfile.weightGoal;
+    const userHeight = userProfile.height;
     const beginDate = formatDate(userProfile.beginnDate);
 
     const bodyFatProgress = calculateGoalProgress(startKFA, currentKFA, targetKFA);
     const bodyWeightProgress = calculateGoalProgress(startingWeight, currentWeight, weightGoal);
+    const BMI = calculateBMI(currentWeight, userHeight / 100).toFixed(1);
 
     return(
         <>
@@ -54,12 +57,19 @@ function Dashboard(){
                     <span>{currentWeight} kg</span>
                     <span>{currentWeight - startingWeight} kg</span>
                 </div>
+
                 <div className="progress-bar">
                     <progress className="bodyweight-progressbar" value={bodyWeightProgress} max={100}></progress>
                 </div>
+
                 <div className="bodyweight-details">
                     <span>Start: {startingWeight} kg</span>
                     <span>Ziel: {weightGoal} kg</span>
+                </div>
+
+                <div className="BMI-Overview">
+                    <span>BMI</span>
+                    <span>{BMI}</span>
                 </div>
             </div>
         </>

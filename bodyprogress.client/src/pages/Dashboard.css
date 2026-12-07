@@ -24,3 +24,8 @@
 .bodyfat-progressbar,.bodyweight-progressbar{
     width: 80vw;
 }
+
+.BMI-Overview{
+    display: flex;
+    flex-direction: column;
+}
