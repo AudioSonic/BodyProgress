@@ -28,6 +28,7 @@ function Dashboard(){
 
     const currentKFA = measurements[measurements.length-1].bodyFat;
     const currentWeight = measurements[measurements.length-1].weight;
+    const lastMeasurement = formatDate(measurements[measurements.length-1].date);
 
     const startKFA = userProfile.startBodyFat;
     const targetKFA = userProfile.bodyFatGoal;
@@ -67,10 +68,23 @@ function Dashboard(){
                     <span>Ziel: {weightGoal} kg</span>
                 </div>
 
-                <div className="BMI-Overview">
-                    <span>BMI</span>
-                    <span>{BMI}</span>
+                <div className="dashboard-measurements">
+                    <div className="BMI-Overview">
+                        <span>BMI</span>
+                        <span>{BMI}</span>
+                    </div>
+
+                    <div className="last-measurement">
+                        <span>Letzte Messung</span>
+                        <span>{lastMeasurement}</span>
+                    </div>
+
+                    <div className="next-milestone">
+                        <span>Nächster Milestone</span>
+                        <span>105 kg</span>
+                    </div>
                 </div>
+
             </div>
         </>
     )
