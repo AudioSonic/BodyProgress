@@ -18,5 +18,7 @@ namespace BodyProgress.Server.Data
         public DateTime EndDate { get; set; }
         public decimal? WeightGoal { get; set; }
         public decimal? BodyFatGoal { get; set; }
+
+        public IList<Measurement> Measurements { get; set; } = [];
     }
 }
