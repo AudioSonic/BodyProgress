@@ -13,7 +13,7 @@
         public decimal? Thigh { get; set; }
         public decimal? Calf { get; set; }
 
-        public int UserProfiletId { get; set; }
+        public int UserProfileId { get; set; }
         public UserProfile? UserProfile { get; set; }
         public IList<ProgressPhoto> ProgressPhotos { get; set; } = [];
     }
