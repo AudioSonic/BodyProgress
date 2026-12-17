@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BodyProgress.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+283311c355b3fdffc49c64dbfd76b87dab1ad1d1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a1ba31d606de3b4ff0c6f25aaa4d39023014547")]
 [assembly: System.Reflection.AssemblyProductAttribute("BodyProgress.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BodyProgress.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

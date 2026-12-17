@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="D:/GitHub/Recipio/bodyprogress.client/Recipio.Client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="D:/GitHub/Recipio/BodyProgress.Server/Recipio.Server.csproj" />
+</Solution>

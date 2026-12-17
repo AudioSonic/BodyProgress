@@ -5,7 +5,7 @@ import Logo from '../../assets/logo.png';
 function Header(){
     return(
         <header className="app-header">
-            <Link to="/dashboard">
+            <Link to="/recipes">
                 <img className="header-logo"  src={Logo} alt="Logo" />
             </Link>
 

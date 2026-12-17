@@ -1,8 +1,8 @@
 .bottom-navigation{
     display: flex;
     gap: 20px;
-    justify-content: center;
-    margin-bottom: 20px;
+    justify-content: space-evenly;
+    margin: 12px 0;
 }
 
 .bottom-navigation a {
@@ -12,4 +12,14 @@
 
 .bottom-navigation a.active {
     color: gold;
+}
+
+.navigation-icon{
+    width: 45px;
+}
+
+.navigation-button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
